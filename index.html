@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WC Contabilidade - Gestão Contábil, Tributária e Financeira em Tocantins</title>
+    <meta name="description"
+        content="WC Contabilidade - Escritório especializado em redução tributária, gestão financeira (BPO), assessoria contábil e departamento pessoal em Augustinópolis - TO.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Google Fonts: Poppins & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ============================================ -->
+    <!-- AMBIENT LIGHTING BACKGROUND (EFEITO 3D GLOW) -->
+    <!-- ============================================ -->
+    <div class="ambient-glow glow-top-left"></div>
+    <div class="ambient-glow glow-center-right"></div>
+    <div class="ambient-glow glow-bottom-left"></div>
+
+    <!-- ============================================ -->
+    <!-- CABEÇALHO / NAVBAR                           -->
+    <!-- ============================================ -->
+    <header class="header" id="navbar">
+        <div class="container header-container">
+            <!-- Logo Oficial: WC Contabilidade -->
+            <a href="#" class="brand-logo" aria-label="WC Contabilidade - Início">
+                <img src="images/logo.png" alt="WC Contabilidade" class="brand-logo-img">
+            </a>
+
+            <!-- Navegação Desktop -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li><a href="#processo" class="nav-link">Como Funciona</a></li>
+                    <li><a href="#simulador" class="nav-link">Simulador</a></li>
+                    <li><a href="#proposta" class="nav-link">Simular Proposta</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <!-- Ações Header -->
+            <div class="header-actions">
+                <a href="https://wa.me/556391263748?text=Ol%C3%A1%21+Gostaria+de+falar+com+a+equipe+da+WC+Contabilidade."
+                    target="_blank" class="btn btn-gold header-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Falar com Especialista</span>
+                </a>
+
+                <!-- Botão Menu Mobile -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay do Menu Mobile -->
+    <div class="mobile-menu-overlay" id="mobile-overlay"></div>
+
+    <!-- ============================================ -->
+    <!-- HERO SECTION (COM VÍDEO DE FUNDO & 3D CARD)  -->
+    <!-- ============================================ -->
+    <section class="hero-section" id="inicio">
+        <!-- VÍDEO DE FUNDO (BACKGROUND VIDEO) -->
+        <div class="hero-video-wrapper">
+            <video class="hero-video-bg" autoplay muted loop playsinline>
+                <!-- Vídeo adicionado pelo usuário -->
+                <source src="videos/meu-video.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos em HTML5.
+            </video>
+            <!-- Overlay escuro/dourado para garantir leitura perfeita dos textos -->
+            <div class="hero-video-overlay"></div>
+        </div>
+
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Contabilidade Estratégica & Inteligência Financeira</span>
+                </div>
+
+                <h1 class="hero-title">
+                    A gestão contábil de <span class="text-gold-gradient">alta performance</span> que seu negócio
+                    precisa para crescer.
+                </h1>
+
+                <p class="hero-description">
+                    Reduza impostos legalmente, organize seu fluxo financeiro e tome decisões baseadas em dados seguros
+                    com a assessoria da <strong>WC Contabilidade</strong>.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#proposta" class="btn btn-gold btn-glow">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <span>Receber uma Proposta</span>
+                    </a>
+                    <a href="https://wa.me/556391263748?text=Ol%C3%A1%21+Acessei+o+site+da+WC+Contabilidade+e+desejo+uma+consultoria+inicial."
+                        target="_blank" class="btn btn-glass">
+                        <i class="fa-brands fa-whatsapp text-gold"></i>
+                        <span>Atendimento Imediato</span>
+                    </a>
+                </div>
+
+                <!-- Mini Destaques / Tags -->
+                <div class="hero-highlights">
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-circle-check text-gold"></i>
+                        <span>Atendimento Humanizado</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-circle-check text-gold"></i>
+                        <span>100% Digital e Seguro</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fa-solid fa-circle-check text-gold"></i>
+                        <span>Planejamento Tributário</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Termômetro de Economia Interativo (Hero Card) -->
+            <div class="hero-visual">
+                <div class="glass-card hero-card thermometer-card" id="economy-thermometer">
+                    <div class="thermo-top-bar">
+                        <div class="thermo-currency-badge" aria-hidden="true">
+                            <span class="thermo-currency-ring"></span>
+                            <span class="thermo-currency-symbol">R$</span>
+                        </div>
+                        <div class="thermo-top-text">
+                            <span class="thermo-eyebrow">
+                                <i class="fa-solid fa-temperature-high"></i>
+                                Termômetro de Economia
+                            </span>
+                            <span class="thermo-live-tag" id="thermo-level-badge">Desperdício Alto</span>
+                        </div>
+                    </div>
+
+                    <h2 class="thermo-title">
+                        Já calculou quanto dinheiro vai pro lixo em <span class="text-gold-gradient">impostos pagos a
+                            maior</span> nos últimos 5 anos?
+                    </h2>
+
+                    <!-- Seletor de Perfil -->
+                    <div class="thermo-segment-group" role="group" aria-label="Perfil da empresa">
+                        <button type="button" class="thermo-seg-btn active" data-rate="0.032"
+                            data-label="Comércio / Varejo">
+                            Comércio
+                        </button>
+                        <button type="button" class="thermo-seg-btn" data-rate="0.045" data-label="Serviços / Clínicas">
+                            Serviços
+                        </button>
+                        <button type="button" class="thermo-seg-btn" data-rate="0.038" data-label="Indústria / Agro">
+                            Indústria &amp; Agro
+                        </button>
+                    </div>
+
+                    <!-- Controle de Faturamento -->
+                    <div class="thermo-slider-wrap">
+                        <div class="thermo-slider-header">
+                            <label for="thermo-revenue">Faturamento mensal médio</label>
+                            <strong class="thermo-revenue-val" id="thermo-revenue-display">R$ 60.000/mês</strong>
+                        </div>
+                        <input type="range" id="thermo-revenue" class="thermo-range" min="15000" max="300000"
+                            step="5000" value="60000" aria-label="Faturamento mensal médio">
+                        <div class="thermo-scale-labels">
+                            <span>R$ 15 mil</span>
+                            <span>R$ 150 mil</span>
+                            <span>R$ 300 mil+</span>
+                        </div>
+                    </div>
+
+                    <!-- Barra Visual do Termômetro -->
+                    <div class="thermo-meter-box">
+                        <div class="thermo-meter-track">
+                            <div class="thermo-meter-fill" id="thermo-meter-fill" style="width: 52%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Resultado Financeiro Imediato -->
+                    <div class="thermo-result-panel">
+                        <div class="thermo-result-main">
+                            <span class="thermo-result-label">Perda estimada em 5 anos (60 meses)</span>
+                            <div class="thermo-result-value" id="thermo-5yr-loss">R$ 115.200</div>
+                        </div>
+                        <div class="thermo-result-sub">
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                            <span>Ganho imediato de até <strong id="thermo-monthly-save">R$ 1.920/mês</strong> no seu
+                                caixa</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA em Destaque -->
+                    <div class="thermo-cta-group">
+                        <a href="https://wa.me/556391263748?text=Ol%C3%A1%21+Fiz+o+teste+no+Term%C3%B4metro+de+Economia+e+quero+descobrir+como+recuperar+impostos+pagos+a+maior."
+                            target="_blank" rel="noopener noreferrer"
+                            class="btn btn-gold btn-glow btn-block thermo-cta-btn" id="thermo-whatsapp-cta">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Estancar Esse Prejuízo Agora</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#simulador" class="thermo-secondary-link">
+                            Ou calcular detalhadamente no Simulador Completo <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                    </div>
+
+                    <p class="thermo-footnote">
+                        *Estimativa média com base em revisões fiscais (PIS/COFINS, ICMS-ST e Fator R) dos últimos 60
+                        meses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SEÇÃO DE ESTATÍSTICAS RÁPIDAS                 -->
+    <!-- ============================================ -->
+    <section class="stats-bar-section">
+        <div class="container">
+            <div class="stats-grid glass-card">
+                <div class="stat-card">
+                    <h3 class="stat-value"><span data-target="350">0</span>+</h3>
+                    <p class="stat-title">Empresas Atendidas</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-card">
+                    <h3 class="stat-value"><span data-target="10">0</span>X</h3>
+                    <p class="stat-title">mais aplicações tecnológicas no mercado</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-card">
+                    <h3 class="stat-value"><span data-target="99">0</span>%</h3>
+                    <p class="stat-title">Satisfação de Clientes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SEÇÃO SOBRE NÓS COM MISSÃO, VISÃO E VALORES  -->
+    <!-- ============================================ -->
+    <section class="about-section section-padding" id="sobre">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">QUEM SOMOS</span>
+                <h2 class="section-title">Mais que contabilidade: somos parceiros do seu <span
+                        class="text-gold-gradient">crescimento</span></h2>
+                <p class="section-subtitle">
+                    A <strong>WC Contabilidade</strong> combina a precisão técnica da contabilidade com a tecnologia e
+                    dinamismo do mercado para entregar resultados reais e segurança financeira ao seu negócio.
+                </p>
+            </div>
+
+            <!-- História / Apresentação Institucional -->
+            <div class="about-story-grid">
+                <div class="story-content glass-card card-3d" data-tilt>
+                    <h3 class="story-title"><i class="fa-solid fa-landmark text-gold"></i> Nossa História & Atuação</h3>
+                    <p class="story-text">
+                        Sediada em Augustinópolis - TO, a WC Contabilidade nasceu com a proposta de descomplicar a
+                        rotina tributária e impulsionar o empreendedorismo regional. Entregamos soluções sob medida, com
+                        atendimento consultivo, relatórios estratégicos e dedicação contínua ao sucesso de cada
+                        parceiro.
+                    </p>
+                    <div class="story-checkmarks">
+                        <div class="check-item">
+                            <i class="fa-solid fa-check-double text-gold"></i>
+                            <span>Equipe capacitada e registrada no Conselho Regional de Contabilidade (CRC)</span>
+                        </div>
+                        <div class="check-item">
+                            <i class="fa-solid fa-check-double text-gold"></i>
+                            <span>Atendimento humanizado e suporte próximo para sua empresa</span>
+                        </div>
+                        <div class="check-item">
+                            <i class="fa-solid fa-check-double text-gold"></i>
+                            <span>Consultoria contínua para redução legal da carga tributária</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="story-badge-card glass-card">
+                    <div class="gold-seal">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h4 class="seal-title">Excelência & Confiança</h4>
+                    <p class="seal-desc">
+                        Especialistas em Planejamento Tributário, Recuperação de Créditos e Gestão Financeira para
+                        empresas em Tocantins e todo o Brasil.
+                    </p>
+                    <a href="#proposta" class="btn btn-gold btn-sm">Solicitar Reunião</a>
+                </div>
+            </div>
+
+            <!-- CARDS DE MISSÃO, VISÃO E VALORES (COM DICAS SOLICITADAS) -->
+            <div class="mvv-grid">
+                <!-- Missão -->
+                <div class="mvv-card glass-card card-3d" data-tilt>
+                    <div class="mvv-icon-wrap">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3 class="mvv-title">Missão</h3>
+                    <p class="mvv-hint">
+                        Proporcionar tranquilidade, conformidade fiscal e segurança financeira aos nossos parceiros
+                        através de soluções contábeis inteligentes e inovadoras.
+                    </p>
+                </div>
+
+                <!-- Visão -->
+                <div class="mvv-card glass-card card-3d" data-tilt>
+                    <div class="mvv-icon-wrap">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="mvv-title">Visão</h3>
+                    <p class="mvv-hint">
+                        Ser a principal referência em contabilidade consultiva e gestão estratégica no Tocantins,
+                        reconhecida pela excelência, ética e inovação contínua.
+                    </p>
+                </div>
+
+                <!-- Valores -->
+                <div class="mvv-card glass-card card-3d" data-tilt>
+                    <div class="mvv-icon-wrap">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="mvv-title">Valores</h3>
+                    <p class="mvv-hint">
+                        Local para adicionar os Valores da WC Contabilidade — Exemplo: Ética inegociável,
+                        Transparência, Pontualidade com prazos, Compromisso com a economia do cliente e Atendimento
+                        humanizado.
+                    </p>
+                </div>
+            </div>
+
+            <!-- ESPAÇO PARA OS DOIS CONTADORES RESPONSÁVEIS -->
+            <div class="accountants-subsection">
+                <div class="accountants-header text-center">
+                    <span class="section-badge">LIDERANÇA CONTÁBIL</span>
+                    <h3 class="accountants-heading">Conheça Nossos <span class="text-gold-gradient">Contadores</span>
+                    </h3>
+                    <p class="accountants-subheading">
+                        Profissionais dedicados à segurança fiscal, planejamento tributário e crescimento estratégico da
+                        sua empresa.
+                    </p>
+                </div>
+
+                <div class="accountants-grid">
+                    <!-- Contador 1 -->
+                    <div class="accountant-card glass-card card-3d" data-tilt>
+                        <div class="accountant-photo-box">
+                            <img src="images/contador-1.jpeg" alt="Wendel Matheus Torres Morais - WC Contabilidade" class="accountant-photo-img">
+                        </div>
+
+                        <div class="accountant-info">
+                            <span class="accountant-crc">Cofundador • WC Contabilidade</span>
+                            <h4 class="accountant-name">Wendel Matheus Torres Morais</h4>
+                            <p class="accountant-role-line">
+                                Contador | Analista Tributário | Analista Financeiro | Consultor Empresarial
+                            </p>
+                            <p class="accountant-bio">
+                                Cofundador da WC Contabilidade, atua na gestão contábil, fiscal, tributária e financeira
+                                de empresas, com foco em planejamento estratégico, eficiência operacional, inteligência
+                                tributária e desenvolvimento empresarial.
+                            </p>
+
+                            <div class="accountant-specialties">
+                                <strong>Principais Especialidades:</strong>
+                                <div class="accountant-tags">
+                                    <span class="accountant-tag">Contabilidade Consultiva</span>
+                                    <span class="accountant-tag">Planejamento Tributário</span>
+                                    <span class="accountant-tag">Controladoria &amp; Custos</span>
+                                    <span class="accountant-tag">Compliance Fiscal</span>
+                                    <span class="accountant-tag">Inteligência de Negócios</span>
+                                </div>
+
+                                <details class="accountant-more">
+                                    <summary class="accountant-more-toggle">
+                                        <span>Ver perfil completo e áreas de atuação</span>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </summary>
+
+                                    <div class="accountant-more-content">
+                                        <p>
+                                            Possui atuação direcionada à análise de demonstrações contábeis, planejamento
+                                            tributário, gestão financeira, controladoria, regularização empresarial e
+                                            estruturação de negócios, buscando transformar informações contábeis em
+                                            soluções estratégicas para a tomada de decisões.
+                                        </p>
+                                        <p>
+                                            Defende uma contabilidade moderna, consultiva e analítica, que ultrapassa o
+                                            cumprimento das obrigações legais e assume um papel fundamental na redução
+                                            da carga tributária, na gestão de riscos e no crescimento sustentável das
+                                            organizações.
+                                        </p>
+                                        <p>
+                                            Comprometido com a excelência técnica, a ética profissional e a inovação
+                                            tecnológica, busca constantemente o aprimoramento de conhecimentos e
+                                            metodologias que proporcionem maior segurança, rentabilidade e
+                                            competitividade aos seus clientes.
+                                        </p>
+
+                                        <h5 class="accountant-subhead">Áreas de atuação e competências profissionais</h5>
+                                        <ul class="accountant-skills-list">
+                                            <li><i class="fa-solid fa-check text-gold"></i> Contabilidade Consultiva e Estratégica</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Análise e Planejamento Tributário</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Análise Econômico-Financeira</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Consultoria e Gestão Empresarial</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Controladoria e Gestão de Custos</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Planejamento Societário e Patrimonial</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Análise de Demonstrações Contábeis</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Compliance Fiscal e Tributário</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Inteligência de Negócios e Indicadores de Desempenho</li>
+                                            <li><i class="fa-solid fa-check text-gold"></i> Gestão e Otimização de Processos Empresariais</li>
+                                        </ul>
+
+                                        <div class="accountant-purpose">
+                                            <strong>Propósito profissional</strong>
+                                            <p>
+                                                Transformar a contabilidade em um instrumento de inteligência empresarial,
+                                                promovendo segurança, eficiência tributária e crescimento sustentável por
+                                                meio de soluções personalizadas e decisões fundamentadas em dados.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contador 2 -->
+                    <div class="accountant-card glass-card card-3d" data-tilt>
+                        <div class="accountant-photo-box">
+                            <img src="images/contador-2.jpeg" alt="Carolaine Alencar - WC Contabilidade" class="accountant-photo-img">
+                        </div>
+
+                        <div class="accountant-info">
+                            <span class="accountant-crc">Contadora • WC Contabilidade</span>
+                            <h4 class="accountant-name">Carolaine Alencar</h4>
+                            <p class="accountant-role-line">
+                                Graduada em Ciências Contábeis | Especialista em Contabilidade, Gestão e Tributação
+                            </p>
+                            <p class="accountant-bio">
+                                Prazer, sou Carolaine Alencar, contadora! Acredito que a contabilidade vai muito além de
+                                números, cálculos e obrigações fiscais: ela é uma ferramenta essencial para orientar
+                                decisões, proporcionar segurança e contribuir para o crescimento sustentável dos
+                                negócios.
+                            </p>
+
+                            <div class="accountant-specialties">
+                                <strong>Principais Especialidades:</strong>
+                                <div class="accountant-tags">
+                                    <span class="accountant-tag">Contabilidade &amp; Gestão</span>
+                                    <span class="accountant-tag">Tributação</span>
+                                    <span class="accountant-tag">Análise &amp; Organização</span>
+                                    <span class="accountant-tag">Orientação Prática</span>
+                                    <span class="accountant-tag">Atendimento Próximo</span>
+                                </div>
+
+                                <details class="accountant-more">
+                                    <summary class="accountant-more-toggle">
+                                        <span>Ver perfil completo e trajetória</span>
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </summary>
+
+                                    <div class="accountant-more-content">
+                                        <p>
+                                            Tenho um perfil organizado, analítico e comprometido com o aprendizado
+                                            contínuo. Gosto de compreender os desafios, buscar soluções e transformar
+                                            informações complexas em orientações claras e práticas.
+                                        </p>
+                                        <p>
+                                            Na minha atuação profissional, valorizo a responsabilidade, a transparência e
+                                            a atenção aos detalhes. Acredito que cada empresa tem sua própria história e
+                                            que uma contabilidade de qualidade deve acompanhar essa trajetória com
+                                            proximidade, conhecimento e compromisso.
+                                        </p>
+                                        <p>
+                                            Fazer parte da WC Contabilidade é colocar esses valores em prática todos os
+                                            dias, contribuindo para que empreendedores tenham mais segurança para
+                                            administrar, planejar e crescer.
+                                        </p>
+
+                                        <div class="accountant-purpose">
+                                            <strong>Propósito profissional</strong>
+                                            <p>
+                                                "Porque, para mim, cuidar da contabilidade também é cuidar dos caminhos e
+                                                dos sonhos de quem empreende."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SEÇÃO DE SERVIÇOS (ESPELHADA NA REFERÊNCIA)  -->
+    <!-- ============================================ -->
+    <section class="services-section section-padding" id="servicos">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">NOSSOS SERVIÇOS</span>
+                <h2 class="section-title">Soluções completas para <span class="text-gold-gradient">impulsionar</span>
+                    seu negócio</h2>
+                <p class="section-subtitle">
+                    Estrutura robusta de serviços contábeis, fiscais, trabalhistas e financeiros sob medida para o porte
+                    da sua empresa.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Serviço 1: Planejamento Tributário -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="service-title">Planejamento Tributário</h3>
+                    <p class="service-desc">
+                        Análise aprofundada da sua operação para escolha do melhor enquadramento (Simples Nacional,
+                        Lucro Presumido ou Lucro Real), reduzindo a carga fiscal com 100% de respaldo na lei.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Estudo de Elisão Fiscal</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Redução de Custos com Tributos</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Diagnóstico Preventivo</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Solicitar Análise <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 2: Recuperação de Impostos -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="service-title">Recuperação de Impostos</h3>
+                    <p class="service-desc">
+                        Identificação e recuperação administrativa de tributos pagos a maior ou indevidamente nos
+                        últimos 5 anos, injetando capital de giro vital diretamente no caixa da sua empresa.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Revisão dos últimos 60 meses</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Compensação rápida e segura</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Créditos de PIS/COFINS e ICMS</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Solicitar Diagnóstico <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 3: Consultoria & BPO Financeiro -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">BPO Financeiro</h3>
+                    <p class="service-desc">
+                        Terceirização da rotina financeira do seu negócio: contas a pagar, contas a receber, conciliação
+                        bancária diária, fluxo de caixa e relatórios gerenciais com indicadores claros.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Conciliação Bancária Diária</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Emissão de Notas e Boletos</li>
+                        <li><i class="fa-solid fa-circle-check"></i> DRE e Relatórios de Lucratividade</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Conhecer o BPO <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 4: Contabilidade Completa -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <h3 class="service-title">Assessoria Contábil</h3>
+                    <p class="service-desc">
+                        Elaboração de balanços, balancetes, livros fiscais, demonstrações contábeis e atendimento a
+                        todas as obrigações acessórias do Fisco Municipal, Estadual e Federal.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Balanço Patrimonial e DRE</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Escrituração Digital (SPED)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Certidões Negativas em dia</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Saber Mais <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 5: Departamento Pessoal & RH -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <h3 class="service-title">Departamento Pessoal & RH</h3>
+                    <p class="service-desc">
+                        Gestão segura de toda a rotina trabalhista: admissões, rescisões, cálculo de folha de pagamento,
+                        férias, eSocial e assessoria preventiva contra passivos trabalhistas.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Folha de Pagamento & eSocial</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Controle de Benefícios e Férias</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Mitigação de Riscos Trabalhistas</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Saber Mais <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 6: Abertura e Legalização de Empresas -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-building-circle-check"></i>
+                    </div>
+                    <h3 class="service-title">Abertura e Legalização</h3>
+                    <p class="service-desc">
+                        Processo rápido, desburocratizado e 100% assistido para abertura de CNPJ, alterações
+                        contratuais, alvarás de funcionamento, licenças e regularização cadastral.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Abertura ágil de CNPJ</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Obtenção de Alvarás e Licenças</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Blindagem Societária</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Abrir Empresa <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 7: Perícia Financeira e Contábil -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <h3 class="service-title">Perícia Contábil e Financeira</h3>
+                    <p class="service-desc">
+                        Elaboração de laudos periciais judiciais e extrajudiciais, apuração de haveres societários,
+                        cálculos revisionais e suporte técnico especializado para processos.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Laudos Técnicos e Pareceres</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Apuração de Haveres de Sócios</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Assistência Técnica Judicial</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Saber Mais <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Serviço 8: Consultoria para Reforma Tributária -->
+                <div class="service-card glass-card card-3d" data-tilt>
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-gavel"></i>
+                    </div>
+                    <h3 class="service-title">Reforma Tributária & Consultoria</h3>
+                    <p class="service-desc">
+                        Preparação estratégica para a transição dos novos tributos (IBS, CBS e IS), simulando impactos
+                        na precificação e garantindo a competitividade do seu modelo de negócio.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Simulação de Impactos (IBS/CBS)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Adequação de Sistemas e Contratos</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Estratégia de Precificação</li>
+                    </ul>
+                    <a href="#proposta" class="service-link">Consultar Especialista <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- DIFERENCIAIS / POR QUE ESCOLHER              -->
+    <!-- ============================================ -->
+    <section class="differentials-section section-padding" id="diferenciais">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">DIFERENCIAIS</span>
+                <h2 class="section-title">Por que a sua empresa está mais segura com a <span
+                        class="text-gold-gradient">WC Contabilidade</span></h2>
+                <p class="section-subtitle">Entregamos mais do que guias de impostos: entregamos tranquilidade para você
+                    focar no que faz de melhor.</p>
+            </div>
+
+            <div class="diff-grid">
+                <div class="diff-card glass-card card-3d" data-tilt>
+                    <div class="diff-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3 class="diff-title">Atendimento Humanizado & Ágil</h3>
+                    <p class="diff-desc">Você fala diretamente com nossos contadores via WhatsApp, telefone ou e-mail,
+                        sem filas intermináveis ou robôs travados.</p>
+                </div>
+
+                <div class="diff-card glass-card card-3d" data-tilt>
+                    <div class="diff-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="diff-title">Plataforma 100% Digital</h3>
+                    <p class="diff-desc">Envie e receba documentos com poucos cliques através de nossa plataforma em
+                        nuvem, acessível de qualquer dispositivo a qualquer momento.</p>
+                </div>
+
+                <div class="diff-card glass-card card-3d" data-tilt>
+                    <div class="diff-icon"><i class="fa-solid fa-coins"></i></div>
+                    <h3 class="diff-title">Obsessão por Economia Legal</h3>
+                    <p class="diff-desc">Monitoramos constantemente as mudanças na legislação para garantir que sua
+                        empresa nunca pague um centavo a mais do que o devido.</p>
+                </div>
+
+                <div class="diff-card glass-card card-3d" data-tilt>
+                    <div class="diff-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h3 class="diff-title">Pontualidade Rigorosa</h3>
+                    <p class="diff-desc">Compromisso contratual com prazos de entrega das guias e declarações, livrando
+                        sua empresa de multas e juros por atraso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- PASSO A PASSO / COMO FUNCIONA A PARCERIA    -->
+    <!-- ============================================ -->
+    <section class="process-section section-padding" id="processo">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">PASSO A PASSO</span>
+                <h2 class="section-title">Como migrar ou iniciar sua contabilidade <span class="text-gold-gradient">sem
+                        dor de cabeça</span></h2>
+                <p class="section-subtitle">Cuidamos de toda a transição burocrática de forma rápida e transparente.</p>
+            </div>
+
+            <div class="process-steps-grid">
+                <!-- Passo 1 -->
+                <div class="process-step-card glass-card">
+                    <div class="step-badge">01</div>
+                    <h3 class="step-title">Diagnóstico Inicial</h3>
+                    <p class="step-desc">Avaliamos a situação atual da sua empresa, regime tributário e oportunidades
+                        imediatas de economia.</p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="process-step-card glass-card">
+                    <div class="step-badge">02</div>
+                    <h3 class="step-title">Proposta Personalizada</h3>
+                    <p class="step-desc">Apresentamos um plano sob medida com investimento justo e alinhado ao seu
+                        volume operacional.</p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="process-step-card glass-card">
+                    <div class="step-badge">03</div>
+                    <h3 class="step-title">Transição Descomplicada</h3>
+                    <p class="step-desc">Se você já tem contador, nós mesmos cuidamos da solicitação dos arquivos com
+                        ética e rapidez total.</p>
+                </div>
+
+                <!-- Passo 4 -->
+                <div class="process-step-card glass-card">
+                    <div class="step-badge">04</div>
+                    <h3 class="step-title">Gestão Ativa & Crescimento</h3>
+                    <p class="step-desc">Você passa a contar com suporte contínuo, relatórios claros e acompanhamento
+                        estratégico mensal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SIMULADOR TRIBUTÁRIO (IRPF & SIMPLES)        -->
+    <!-- ============================================ -->
+    <section class="simulator-section section-padding" id="simulador">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">FERRAMENTA EXCLUSIVA</span>
+                <h2 class="section-title">Simulador Tributário <span class="text-gold-gradient">Inteligente</span></h2>
+                <p class="section-subtitle">
+                    Descubra sua alíquota efetiva real e estime o imposto devido em segundos. Escolha entre Pessoa
+                    Física ou Empresa abaixo.
+                </p>
+            </div>
+
+            <!-- Abas Seletoras -->
+            <div class="sim-tabs-header">
+                <button class="sim-tab-btn active" data-tab="irpf">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Pessoa Física (IRPF)</span>
+                </button>
+                <button class="sim-tab-btn" data-tab="simples">
+                    <i class="fa-solid fa-building"></i>
+                    <span>Simples Nacional</span>
+                </button>
+                <button class="sim-tab-btn" data-tab="presumido">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <span>Lucro Presumido</span>
+                </button>
+                <button class="sim-tab-btn" data-tab="real">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Lucro Real</span>
+                </button>
+            </div>
+
+            <!-- PAINEL 1: SIMULADOR IRPF (PESSOA FÍSICA) -->
+            <div class="sim-tab-panel active" id="panel-irpf">
+                <div class="sim-grid">
+                    <!-- Formulário de Entrada IRPF -->
+                    <div class="sim-form-card glass-card">
+                        <div class="sim-form-header">
+                            <h3 class="sim-form-title"><i class="fa-solid fa-calculator text-gold"></i> Dados de
+                                Rendimento</h3>
+                            <p class="sim-form-subtitle">Preencha seus rendimentos mensais para apurar a alíquota
+                                efetiva.</p>
+                        </div>
+
+                        <form id="irpf-form" onsubmit="return false;">
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="irpf-gross" class="sim-label">Rendimento Bruto Mensal *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Salário bruto, pró-labore, aluguéis ou outros
+                                            rendimentos tributáveis recebidos no mês.</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="irpf-gross" placeholder="R$ 0,00" value="R$ 6.500,00"
+                                    autocomplete="off" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <div class="sim-input-label-wrap">
+                                        <label for="irpf-dependents" class="sim-label">Nº de Dependentes</label>
+                                        <span class="sim-tooltip-trigger">
+                                            <i class="fa-solid fa-circle-question"></i>
+                                            <span class="sim-tooltip-box">Filhos, cônjuge ou dependentes legais (Dedução
+                                                de R$ 189,59/mês por dependente).</span>
+                                        </span>
+                                    </div>
+                                    <input type="number" id="irpf-dependents" min="0" max="20" placeholder="0"
+                                        value="1">
+                                </div>
+
+                                <div class="form-group">
+                                    <div class="sim-input-label-wrap">
+                                        <label for="irpf-inss" class="sim-label">Previdência Oficial (INSS)</label>
+                                        <span class="sim-tooltip-trigger">
+                                            <i class="fa-solid fa-circle-question"></i>
+                                            <span class="sim-tooltip-box">Valor do desconto de INSS retido em folha ou
+                                                pago como autônomo.</span>
+                                        </span>
+                                    </div>
+                                    <input type="text" id="irpf-inss" placeholder="R$ 0,00" value="R$ 650,00"
+                                        autocomplete="off">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="irpf-other" class="sim-label">Pensão Alimentícia / Outras
+                                        Deduções</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Pensão judicial paga no mês ou contribuição à
+                                            previdência privada (PGBL).</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="irpf-other" placeholder="R$ 0,00" autocomplete="off">
+                            </div>
+
+                            <button type="button" id="irpf-calc-btn" class="btn btn-gold btn-block btn-glow">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Recalcular Estimativa IRPF</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Resultado IRPF -->
+                    <div class="sim-result-box" id="irpf-result-box">
+                        <!-- Renderizado dinamicamente via tax-simulator.js -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAINEL 2: SIMULADOR SIMPLES NACIONAL (PESSOA JURÍDICA) -->
+            <div class="sim-tab-panel" id="panel-simples">
+                <div class="sim-grid">
+                    <!-- Formulário de Entrada Simples -->
+                    <div class="sim-form-card glass-card">
+                        <div class="sim-form-header">
+                            <h3 class="sim-form-title"><i class="fa-solid fa-building text-gold"></i> Dados da Empresa
+                            </h3>
+                            <p class="sim-form-subtitle">Informe o faturamento da sua empresa para calcular a alíquota
+                                do DAS.</p>
+                        </div>
+
+                        <form id="simples-form" onsubmit="return false;">
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="simples-anexo" class="sim-label">Atividade / Anexo do Simples *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Selecione o anexo correspondente ao tipo de
+                                            atividade da sua empresa.</span>
+                                    </span>
+                                </div>
+                                <select id="simples-anexo" required>
+                                    <option value="ANEXO_I">Anexo I - Comércio em Geral (Inicia em 4,0%)</option>
+                                    <option value="ANEXO_II">Anexo II - Indústria e Fábricas (Inicia em 4,5%)</option>
+                                    <option value="ANEXO_III" selected>Anexo III - Prestação de Serviços em Geral
+                                        (Inicia em 6,0%)</option>
+                                    <option value="ANEXO_IV">Anexo IV - Serviços Especiais / Obras / Advocacia (Inicia
+                                        em 4,5% - s/ CPP no DAS)</option>
+                                    <option value="ANEXO_V">Anexo V - Serviços Técnicos / TI / Medicina (Inicia em
+                                        15,5%)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="simples-rbt12" class="sim-label">Faturamento dos Últimos 12 Meses
+                                        (RBT12) *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Soma de todo o faturamento bruto dos últimos 12
+                                            meses anteriores ao período apurado.</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="simples-rbt12" placeholder="R$ 0,00" value="R$ 240.000,00"
+                                    autocomplete="off" required>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="simples-month" class="sim-label">Faturamento Previsto para o Mês
+                                        *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Valor total das notas fiscais emitidas no mês que
+                                            deseja simular o imposto.</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="simples-month" placeholder="R$ 0,00" value="R$ 20.000,00"
+                                    autocomplete="off" required>
+                            </div>
+
+                            <button type="button" id="simples-calc-btn" class="btn btn-gold btn-block btn-glow">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Recalcular Estimativa DAS</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Resultado Simples Nacional -->
+                    <div class="sim-result-box" id="simples-result-box">
+                        <!-- Renderizado dinamicamente via tax-simulator.js -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAINEL 3: SIMULADOR LUCRO PRESUMIDO -->
+            <div class="sim-tab-panel" id="panel-presumido">
+                <div class="sim-grid">
+                    <!-- Formulário de Entrada Lucro Presumido -->
+                    <div class="sim-form-card glass-card">
+                        <div class="sim-form-header">
+                            <h3 class="sim-form-title"><i class="fa-solid fa-scale-balanced text-gold"></i> Dados -
+                                Lucro Presumido</h3>
+                            <p class="sim-form-subtitle">Informe a receita bruta mensal e o ramo de atividade da
+                                empresa.</p>
+                        </div>
+
+                        <form id="pres-form" onsubmit="return false;">
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="pres-sector" class="sim-label">Atividade Econômica *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">A alíquota de presunção é de 32% para serviços e
+                                            8% para comércio e indústria.</span>
+                                    </span>
+                                </div>
+                                <select id="pres-sector" required>
+                                    <option value="SERVICOS" selected>Prestação de Serviços (Presunção: 32% IRPJ / 32%
+                                        CSLL)</option>
+                                    <option value="COMERCIO">Comércio / Venda de Mercadorias (Presunção: 8% IRPJ / 12%
+                                        CSLL)</option>
+                                    <option value="INDUSTRIA">Indústria / Produção Fabril (Presunção: 8% IRPJ / 12%
+                                        CSLL)</option>
+                                    <option value="TRANSPORTE">Transporte de Cargas / Outros (Presunção: 8% IRPJ / 12%
+                                        CSLL)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="pres-gross" class="sim-label">Faturamento Bruto Mensal *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Valor total das receitas brutas auferidas no mês
+                                            pela empresa.</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="pres-gross" placeholder="R$ 0,00" value="R$ 50.000,00"
+                                    autocomplete="off" required>
+                            </div>
+
+                            <button type="button" id="pres-calc-btn" class="btn btn-gold btn-block btn-glow">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Calcular Lucro Presumido</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Resultado Lucro Presumido -->
+                    <div class="sim-result-box" id="pres-result-box">
+                        <!-- Renderizado dinamicamente via tax-simulator.js -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAINEL 4: SIMULADOR LUCRO REAL -->
+            <div class="sim-tab-panel" id="panel-real">
+                <div class="sim-grid">
+                    <!-- Formulário de Entrada Lucro Real -->
+                    <div class="sim-form-card glass-card">
+                        <div class="sim-form-header">
+                            <h3 class="sim-form-title"><i class="fa-solid fa-chart-line text-gold"></i> Dados - Lucro
+                                Real</h3>
+                            <p class="sim-form-subtitle">Informe o faturamento bruto e os custos/despesas dedutíveis do
+                                período.</p>
+                        </div>
+
+                        <form id="real-form" onsubmit="return false;">
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="real-sector" class="sim-label">Segmento da Empresa *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Setor econômico para cálculo dos impostos
+                                            estaduais ou municipais.</span>
+                                    </span>
+                                </div>
+                                <select id="real-sector" required>
+                                    <option value="SERVICOS" selected>Prestação de Serviços (ISS Médio 3%)</option>
+                                    <option value="COMERCIO">Comércio / Varejo (ICMS Não-Cumulativo Médio 4%)</option>
+                                    <option value="INDUSTRIA">Indústria / Fábrica (ICMS + IPI Líquido 5%)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="real-gross" class="sim-label">Faturamento Bruto Mensal *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Total das receitas brutas tributáveis do
+                                            mês.</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="real-gross" placeholder="R$ 0,00" value="R$ 80.000,00"
+                                    autocomplete="off" required>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="sim-input-label-wrap">
+                                    <label for="real-costs" class="sim-label">Despesas Operacionais & Custos Totais
+                                        *</label>
+                                    <span class="sim-tooltip-trigger">
+                                        <i class="fa-solid fa-circle-question"></i>
+                                        <span class="sim-tooltip-box">Custos de mercadorias, insumos, folha de
+                                            pagamento, aluguéis e despesas necessárias à atividade.</span>
+                                    </span>
+                                </div>
+                                <input type="text" id="real-costs" placeholder="R$ 0,00" value="R$ 55.000,00"
+                                    autocomplete="off" required>
+                            </div>
+
+                            <button type="button" id="real-calc-btn" class="btn btn-gold btn-block btn-glow">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Calcular Lucro Real</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Resultado Lucro Real -->
+                    <div class="sim-result-box" id="real-result-box">
+                        <!-- Renderizado dinamicamente via tax-simulator.js -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FORMULÁRIO DE PROPOSTA INTERATIVO / SIMULADOR -->
+    <!-- ============================================ -->
+    <section class="proposal-section section-padding" id="proposta">
+        <div class="container">
+            <div class="proposal-wrapper glass-card card-3d" data-tilt>
+                <div class="proposal-grid">
+                    <div class="proposal-info">
+                        <span class="section-badge">ORÇAMENTO RÁPIDO</span>
+                        <h2 class="proposal-title">Receba uma proposta personalizada para sua empresa</h2>
+                        <p class="proposal-desc">
+                            Preencha o formulário ao lado e a equipe da <strong>WC Contabilidade</strong> entrará em
+                            contato em até <strong>2 horas úteis</strong> com um diagnóstico inicial gratuito.
+                        </p>
+
+                        <div class="contact-quick-list">
+                            <div class="quick-contact-item">
+                                <i class="fa-solid fa-phone text-gold"></i>
+                                <div>
+                                    <span>Telefone / WhatsApp</span>
+                                    <strong>(63) 9126-3748</strong>
+                                </div>
+                            </div>
+                            <div class="quick-contact-item">
+                                <i class="fa-solid fa-envelope text-gold"></i>
+                                <div>
+                                    <span>E-mail Corporativo</span>
+                                    <strong>wccontabilidade.to@gmail.com</strong>
+                                </div>
+                            </div>
+                            <div class="quick-contact-item">
+                                <i class="fa-solid fa-location-dot text-gold"></i>
+                                <div>
+                                    <span>Endereço</span>
+                                    <strong>Av. Antônio do Bar, 596 A, Centro - Augustinópolis/TO</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulário de Contato -->
+                    <div class="proposal-form-container">
+                        <form id="proposal-form" class="proposal-form">
+                            <div class="form-group">
+                                <label for="form-name">Seu Nome Completo *</label>
+                                <input type="text" id="form-name" placeholder="Ex: João da Silva" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-phone">WhatsApp / Telefone *</label>
+                                    <input type="tel" id="form-phone" placeholder="(63) 9126-3748" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Seu E-mail *</label>
+                                    <input type="email" id="form-email" placeholder="seuemail@empresa.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-service">Principal Interesse *</label>
+                                    <select id="form-service" required>
+                                        <option value="" disabled selected>Selecione um serviço...</option>
+                                        <option value="Trocar de Contador">Trocar de Contador</option>
+                                        <option value="Abrir Nova Empresa">Abrir Nova Empresa</option>
+                                        <option value="Planejamento Tributário">Planejamento Tributário / Redução de
+                                            Custos</option>
+                                        <option value="Recuperação de Impostos">Recuperação de Impostos</option>
+                                        <option value="BPO Financeiro">BPO Financeiro (Gestão Financeira)</option>
+                                        <option value="Departamento Pessoal">Departamento Pessoal / Folha</option>
+                                        <option value="Outros">Outros Serviços / Consultoria</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-segment">Segmento da Empresa</label>
+                                    <select id="form-segment">
+                                        <option value="Comércio / Varejo">Comércio / Varejo</option>
+                                        <option value="Prestação de Serviços">Prestação de Serviços</option>
+                                        <option value="Saúde / Clínicas">Saúde / Clínicas / Médicos</option>
+                                        <option value="Tecnologia / Startups">Tecnologia / Startups</option>
+                                        <option value="Indústria / Construção">Indústria / Construção</option>
+                                        <option value="Ainda vou abrir">Ainda vou abrir</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Mensagem ou Detalhes (Opcional)</label>
+                                <textarea id="form-message" rows="3"
+                                    placeholder="Conte brevemente sobre o momento atual da sua empresa..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold btn-block btn-glow">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Enviar Solicitação de Proposta</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FAQ (PERGUNTAS FREQUENTES)                   -->
+    <!-- ============================================ -->
+    <section class="faq-section section-padding" id="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">DÚVIDAS FREQUENTES</span>
+                <h2 class="section-title">Respostas para as principais <span class="text-gold-gradient">dúvidas</span>
+                </h2>
+                <p class="section-subtitle">Tudo o que você precisa saber antes de contratar ou migrar para a WC
+                    Contabilidade.</p>
+            </div>
+
+            <div class="faq-accordion-wrap">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Como funciona o processo de troca para a WC Contabilidade?</span>
+                        <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>É muito simples e você não precisa se desgastar! Nós orientamos a notificação ao seu contador
+                            anterior e cuidamos de toda a solicitação dos documentos e históricos contábeis de forma
+                            ética, ágil e dentro das normas do Conselho Regional de Contabilidade (CRC).</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Quanto tempo leva para abrir uma empresa?</span>
+                        <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Com a modernização dos órgãos públicos e a nossa assessoria especializada, o CNPJ costuma ser
+                            emitido entre 24 a 48 horas úteis após a assinatura digital dos documentos e viabilidade
+                            aprovada na Junta Comercial.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Como a recuperação de impostos pode ajudar minha empresa?</span>
+                        <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Muitas empresas recolhem tributos a maior devido à complexidade da legislação brasileira
+                            (como PIS/COFINS monofásicos no Simples Nacional ou ICMS-ST). Realizamos uma varredura dos
+                            últimos 60 meses e solicitamos a restituição ou compensação do valor diretamente na Receita
+                            Federal.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>O que é BPO Financeiro e quais são as vantagens?</span>
+                        <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>BPO Financeiro é a terceirização da gestão financeira operacional. Nossa equipe assume
+                            tarefas como conciliação bancária, controle de contas a pagar e receber, emissão de notas e
+                            elaboração do fluxo de caixa, permitindo que você foque 100% no crescimento das vendas da
+                            empresa.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Como a contabilidade pode me preparar para a Reforma Tributária?</span>
+                        <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nossos consultores realizam simulações dos impactos do novo sistema dual (IBS e CBS) na sua
+                            cadeia de suprimentos e precificação de produtos/serviços, garantindo que sua empresa
+                            mantenha a margem de lucro e usufrua de todos os créditos tributários previstos na nova lei.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-question">
+                        <span>Como saber se minha empresa está preparada para a reforma tributária?</span>
+                        <i class="fa-solid fa-chevron-down faq-chevron"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Estar preparado vai muito além de cumprir prazos: exige saber exatamente como a transição
+                            para o IBS e a CBS vai impactar sua margem de lucro, seu fluxo de caixa, sua precificação e
+                            o aproveitamento de créditos com fornecedores. Se você ainda não tem essas projeções em
+                            mãos, esse é o momento ideal para agir — e a <strong>WC Contabilidade</strong> é a parceira
+                            estratégica que transforma essa mudança em vantagem competitiva. Com nosso diagnóstico
+                            preventivo e acompanhamento consultivo próximo, blindamos o seu negócio contra surpresas,
+                            identificamos oportunidades de economia legal e damos a segurança que você precisa para
+                            continuar crescendo com confiança na nova era tributária.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- BANNER FINAL DE CHAMADA PARA AÇÃO (CTA)      -->
+    <!-- ============================================ -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-box glass-card card-3d" data-tilt>
+                <div class="cta-content">
+                    <h2 class="cta-title">Pronto para transformar os números da sua empresa em <span
+                            class="text-gold-gradient">lucro real</span>?</h2>
+                    <p class="cta-desc">Fale agora mesmo com a equipe da WC Contabilidade e descubra como pagar menos
+                        impostos dentro da lei.</p>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/556391263748?text=Ol%C3%A1%21+Gostaria+de+agendar+uma+conversa+com+a+WC+Contabilidade."
+                            target="_blank" class="btn btn-gold btn-glow">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>Falar no WhatsApp Agora</span>
+                        </a>
+                        <a href="#proposta" class="btn btn-glass">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>Simular Proposta Online</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- RODAPÉ COMPLETO                              -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Coluna 1: Sobre e Logo -->
+            <div class="footer-col">
+                <a href="#" class="brand-logo footer-logo" aria-label="WC Contabilidade - Início">
+                    <img src="images/logo.png" alt="WC Contabilidade" class="brand-logo-img footer-logo-img">
+                </a>
+                <p class="footer-about-text">
+                    Escritório de contabilidade e consultoria estratégica sediado em Augustinópolis - TO, focado em
+                    redução tributária, BPO financeiro, tecnologia e atendimento humanizado para empresas de todos os
+                    portes.
+                </p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/wccontabilidade.to" target="_blank" aria-label="Instagram"
+                        class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/556391263748" target="_blank" aria-label="WhatsApp" class="social-icon"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Links Rápidos -->
+            <div class="footer-col">
+                <h4 class="footer-title">Navegação</h4>
+                <ul class="footer-links">
+                    <li><a href="#inicio"><i class="fa-solid fa-angle-right"></i> Início</a></li>
+                    <li><a href="#sobre"><i class="fa-solid fa-angle-right"></i> Quem Somos</a></li>
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Nossos Serviços</a></li>
+                    <li><a href="#diferenciais"><i class="fa-solid fa-angle-right"></i> Diferenciais</a></li>
+                    <li><a href="#simulador"><i class="fa-solid fa-angle-right"></i> Simulador Tributário</a></li>
+                    <li><a href="#proposta"><i class="fa-solid fa-angle-right"></i> Solicitar Proposta</a></li>
+                    <li><a href="#faq"><i class="fa-solid fa-angle-right"></i> Dúvidas Frequentes</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Serviços Principais -->
+            <div class="footer-col">
+                <h4 class="footer-title">Serviços</h4>
+                <ul class="footer-links">
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Planejamento Tributário</a></li>
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Recuperação de Impostos</a></li>
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> BPO Financeiro</a></li>
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Abertura de Empresas</a></li>
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Departamento Pessoal</a></li>
+                    <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Reforma Tributária</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Contato e Horários -->
+            <div class="footer-col">
+                <h4 class="footer-title">Atendimento</h4>
+                <div class="footer-contact-info">
+                    <p><i class="fa-solid fa-phone text-gold"></i> (63) 9126-3748</p>
+                    <p><i class="fa-solid fa-envelope text-gold"></i> wccontabilidade.to@gmail.com</p>
+                    <p><i class="fa-solid fa-location-dot text-gold"></i> Av. Antônio do Bar, 596 A, Centro,
+                        Augustinópolis - TO, CEP 77960-000</p>
+                    <p><i class="fa-solid fa-clock text-gold"></i> Seg a Sex: 08h às 18h</p>
+                    <p><i class="fa-solid fa-id-card text-gold"></i> CNPJ: 68.041.931/0001-71</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright e Créditos -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 WC Contabilidade Ltda. Todos os direitos reservados. CNPJ: 68.041.931/0001-71</p>
+                <div class="footer-legal">
+                    <a href="#">Termos de Uso</a>
+                    <span class="sep">•</span>
+                    <a href="#">Política de Privacidade (LGPD)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP COM NOTIFICAÇÃO   -->
+    <!-- ============================================ -->
+    <div class="whatsapp-float-container">
+        <a href="https://wa.me/556391263748?text=Ol%C3%A1%21+Acessei+o+site+da+WC+Contabilidade+e+gostaria+de+um+atendimento."
+            target="_blank" class="whatsapp-float" aria-label="Falar no WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="whatsapp-badge">1</span>
+        </a>
+        <div class="whatsapp-tooltip">
+            <strong>Fale com a WC Contabilidade</strong>
+            <p>Atendimento online no WhatsApp</p>
+        </div>
+    </div>
+
+    <!-- Container para Notificações Toast -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Custom Scripts -->
+    <script src="js/taxConfig.js"></script>
+    <script src="js/tax-simulator.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
