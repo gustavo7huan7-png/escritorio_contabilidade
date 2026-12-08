@@ -292,7 +292,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const whatsappCta = document.getElementById('thermo-whatsapp-cta');
         const segmentBtns = thermoCard.querySelectorAll('.thermo-seg-btn');
 
-        let currentRate = 0.032;
+        let currentRate = 0.028;
         let currentSegment = 'Comércio / Varejo';
 
         const formatBRL = (value) =>
@@ -348,7 +348,7 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.addEventListener('click', () => {
                 segmentBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
-                currentRate = parseFloat(btn.dataset.rate) || 0.032;
+                currentRate = parseFloat(btn.dataset.rate) || 0.028;
                 currentSegment = btn.dataset.label || 'Empresa';
                 updateThermometer();
             });
