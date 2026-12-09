@@ -84,7 +84,8 @@
         <!-- VÍDEO DE FUNDO (BACKGROUND VIDEO) -->
         <div class="hero-video-wrapper">
             <video class="hero-video-bg" autoplay muted loop playsinline>
-                <!-- Vídeo adicionado pelo usuário -->
+                <!-- Vídeo adicionado pelo usuário (WebM prioritário + fallback MP4) -->
+                <source src="videos/meu-video.webm" type="video/webm">
                 <source src="videos/meu-video.mp4" type="video/mp4">
                 Seu navegador não suporta vídeos em HTML5.
             </video>
@@ -366,7 +367,7 @@
                     <!-- Contador 1 -->
                     <div class="accountant-card glass-card card-3d" data-tilt>
                         <div class="accountant-photo-box">
-                            <img src="images/contador-1.jpeg" alt="Wendel Matheus Torres Morais - WC Contabilidade" class="accountant-photo-img">
+                            <img src="images/contador-1.webp" alt="Wendel Matheus Torres Morais - WC Contabilidade" class="accountant-photo-img" loading="lazy">
                         </div>
 
                         <div class="accountant-info">
@@ -448,7 +449,7 @@
                     <!-- Contador 2 -->
                     <div class="accountant-card glass-card card-3d" data-tilt>
                         <div class="accountant-photo-box">
-                            <img src="images/contador-2.jpeg" alt="Carolaine Alencar - WC Contabilidade" class="accountant-photo-img">
+                            <img src="images/contador-2.webp" alt="Carolaine Alencar - WC Contabilidade" class="accountant-photo-img" loading="lazy">
                         </div>
 
                         <div class="accountant-info">
