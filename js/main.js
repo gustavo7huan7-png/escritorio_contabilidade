@@ -243,9 +243,15 @@ document.addEventListener('DOMContentLoaded', () => {
             const service = document.getElementById('form-service').value;
             const segment = document.getElementById('form-segment').value;
             const message = document.getElementById('form-message').value.trim();
+            const lgpdConsent = document.getElementById('form-lgpd');
 
             if (!name || !phone || !email || !service) {
                 showToast('Por favor, preencha todos os campos obrigatórios (*).', 'fa-solid fa-circle-exclamation');
+                return;
+            }
+
+            if (lgpdConsent && !lgpdConsent.checked) {
+                showToast('Marque a opção de aceite da Política de Privacidade (LGPD) para continuar.', 'fa-solid fa-circle-exclamation');
                 return;
             }
 
